@@ -5,17 +5,21 @@
 | Download | Steam Workshop | What to do with it |
 | --- | --- | --- |
 | [**Coaches Window Tint 0.7.8** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Coach_Window_Tint.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845342356) | Put the file directly in your ETS2 mod folder. |
-| [**NaviGate - Coaches Infotainment GPS & Right Mirror 0.3.0** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/NaviGate_Infotainment_Mirror.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846375259) | Put the file directly in your ETS2 mod folder. |
+| [**NaviGate - Coaches Infotainment GPS & Right Mirror 0.5.2** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/NaviGate_Infotainment_Mirror.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846375259) | Put the file directly in your ETS2 mod folder. |
 | [**Coaches Night Ambient Lights 0.28.0** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Coach_Night_Ambient_Lights.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845360590) | Put the file directly in your ETS2 mod folder. |
 | [**Coaches LED Steering Wheels 1.0.5** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Coach_LED_Steering_Wheels.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3844278074) | Put the file directly in your ETS2 mod folder. |
 | [**Dark GPS 1.6.6** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Dark_GPS_ETS2_1.62.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843414168) | Put the file directly in your ETS2 mod folder. |
-| [**NaviGate - Coaches GPS Tablet 0.15.1** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/MAN_NaviGate_Infotainment.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843076175) | Put the file directly in your ETS2 mod folder. |
+| [**NaviGate - Coaches GPS Tablet 0.15.2** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/MAN_NaviGate_Infotainment.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843076175) | Put the file directly in your ETS2 mod folder. |
 | [**Smaller F2 Mirrors - ETS2 1.1.1** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Smaller_F2_Mirrors_1.62.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840400238) | Put the file directly in your ETS2 mod folder. |
 | [**HUD Layout Editor** (.zip)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/HUD_Layout_Editor.zip) | — | Extract the ZIP and follow `START-HERE.txt` to set up the editor. |
 
 Leave `.scs` files packed. In Mod Manager, enable either the direct download or the corresponding Workshop copy, using one copy at a time. The downloads above match the Workshop packages for ETS2 1.62, except for Window Tint, whose sound-restored direct download is described below.
 
 Use either NaviGate GPS Tablet or NaviGate GPS & Right Mirror at a time. Place the GPS & Right Mirror variant above Smaller F2 Mirrors and press F2 once to activate its tablet mirror.
+
+## SCS Convoy - optional NaviGate mods
+
+NaviGate GPS Tablet 0.15.2 and GPS & Right Mirror 0.5.2 are marked as optional for SCS Convoy. The host must allow optional mods; dedicated servers use `mods_optioning: true`. Other players do not need to install them. Operation with a player who does not have the mod still needs in-game verification.
 
 ## Coaches Window Tint 0.7.8
 

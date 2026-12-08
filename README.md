@@ -19,7 +19,7 @@ Use either NaviGate GPS Tablet or NaviGate GPS & Right Mirror at a time. Place t
 
 ## SCS Convoy - optional NaviGate mods
 
-NaviGate GPS Tablet 0.15.2 and GPS & Right Mirror 0.5.2 are marked as optional for SCS Convoy. The host must allow optional mods; dedicated servers use `mods_optioning: true`. Other players do not need to install them. Operation with a player who does not have the mod still needs in-game verification.
+NaviGate GPS Tablet 0.15.2 and GPS & Right Mirror 0.5.2 are marked as optional for SCS Convoy. The host must allow optional mods; dedicated servers use `mods_optioning: true`.
 
 ## Coaches Window Tint 0.7.8
 

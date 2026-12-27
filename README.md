@@ -4,6 +4,7 @@
 
 | Download | Steam Workshop | What to do with it |
 | --- | --- | --- |
+| [**NaviGate - Windshield GPS 0.12.2** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Windshield_GPS_ETS2_1.62.scs) | — | Windshield GPS and four phone models, in portrait or landscape. Put the file directly in your ETS2 mod folder. |
 | [**Coaches Window Tint 0.7.8** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Coach_Window_Tint.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845342356) | Put the file directly in your ETS2 mod folder. |
 | [**NaviGate - Coaches Infotainment GPS & Right Mirror 0.5.2** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/NaviGate_Infotainment_Mirror.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846375259) | Put the file directly in your ETS2 mod folder. |
 | [**Coaches Night Ambient Lights 0.28.0** (.scs)](https://github.com/eSingCZ/mod-downloads/raw/refs/heads/main/Coach_Night_Ambient_Lights.scs) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845360590) | Put the file directly in your ETS2 mod folder. |
